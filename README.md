@@ -81,7 +81,7 @@
 
 ### 🌃 Grand Line Contribution Village
 
-*Every commit raises another building across the sea — rebuilt automatically every night.*
+*Every commit raises another building across the sea — rebuilt automatically every few hours.*
 
 <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution City" width="100%"/>
 
