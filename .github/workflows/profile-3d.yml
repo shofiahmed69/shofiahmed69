@@ -2,12 +2,14 @@ name: GitHub Profile 3D Contribution Graph
 
 on:
   schedule:
-    - cron: "0 */4 * * *" # Runs every 4 hours to keep your contribution city up to date
+    - cron: "*/30 * * * *" # Runs every 30 minutes so new contributions sync quickly
   push:
     branches:
       - main
     paths-ignore:
       - "profile-3d-contrib/**"
+  repository_dispatch:
+    types: [update-profile]
   workflow_dispatch:
 
 concurrency:
